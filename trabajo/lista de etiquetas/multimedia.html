@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+     <meta name="Author" content="Juan Carlos Cadena">
+    <meta name="description" content="Etiquetas de HTML">
+    <meta name="keywords" content="HTML,CSS,JavaScript,etiquetas">
+    <title>Lista de Etiquetas</title>
+    <link rel="stylesheet" type="text/css" href="../lista de etiquetas/css/tema.css">
+</head>
+<body>
+    <main>
+        <header id="principal"> 
+            <div class="logo"></div> 
+            <h1>Lista de etiquetas</h1>                       
+        </header>
+        <nav class="menu">  
+            <ul>
+                <li><a href="Estructural.html">Estructurales</a></li>
+                <li><a class="activo"href="multimedia.html">Multimedia</a></li>
+                <li><a href="control.html">control</a></li>
+            </ul>  
+        </nav>
+        <div id="contenedor_principal"> 
+            <table>
+                <caption>Etiquetas multimedia</caption>
+                <thead>
+                    <tr>
+                        <th>Etiqueta</th>
+                        <th>Descripcion</th>
+                        <th>Propiedades</th>
+                        <th>Ejemplo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><pre>&lt;audio controls&gt;&lt;/audio&gt;</pre></td>
+                        <td><b>src:</b> ruta del audio<br><b>controls:</b> muestra controles</td>
+                        <td>Reproduce un archivo de audio.</td>
+                        <td>
+                            <audio controls>
+                            <br>
+                            <source src="../aseets/horse.ogg" type="audio/ogg">
+                            <br>
+                            <source src="../aseets/horse.mp3" type="audio/mpeg">
+                            <br>
+                            your browser does not support the audio element.
+                            <br>
+                            </audio>
+
+                    </td>
+                    </tr>
+                    <tr>
+                        <td><pre>&lt;img src="imagen.png" alt="texto"&gt;</pre></td>
+                        <td><b>src:</b> ruta de la imagen<br><b>alt:</b> texto alternativo</td>
+                        <td>Inserta una imagen en la página.</td>
+                        <td><img height="120px" src="https://www.emagister.com.co/co/albums/1/7/5/2/3/xxl_cropped_85c705c53edc8f16fd8338046e76040d.jpg" alt="Ejemplo"></td>
+                    </tr>
+                    
+                    <tr>
+                    <td><pre>&lt;video controls&gt;&lt;/video&gt;</pre></td>
+                    <td><b>src:</b> ruta del video<br><b>controls:</b> muestra controles</td>
+                    <td>Reproduce un archivo de video.</td>
+                    <td><video width="200" controls><source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"></video></td>
+                   </tr>
+
+                     <tr>
+                    <td><pre>&lt;figure&gt;&lt;/figure&gt;</pre></td>
+                    <td>Se usa junto con <b>&lt;figcaption&gt;</b></td>
+                    <td>Agrupa contenido visual con su descripción.</td>
+                    <td>
+                     <figure>
+                    <img src="https://www.w3schools.com/html/pic_trulli.jpg" width="120">
+                    <figcaption>Casa en Italia</figcaption>
+                    </figure>
+                     </td>
+                     
+                     </tr>
+                    <tr>
+                     <td><pre>&lt;canvas&gt;&lt;/canvas&gt;</pre></td>
+                     <td><b>width:</b> ancho<br><b>height:</b> alto</td>
+                    <td>Área para dibujar gráficos mediante JavaScript.</td>
+                    <td><canvas width="150" height="80" style="border:1px solid #000000;"></canvas></td>
+                     </tr>
+                </tbody>
+            </table>                  
+        </div>
+        <footer id="fprincipal">
+             <div>Todos los derechos reservados por el SENA</div>
+        </footer>
+    </main>
+    
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Author" content="Juan Carlos Cadena">
+    <meta name="description" content="Etiquetas de HTML">
+    <meta name="keywords" content="HTML,CSS,JavaScript,etiquetas">
+    <title>Lista de Etiquetas</title>
+    <link rel="stylesheet" type="text/css" href="../lista de etiquetas/css/tema.css">
+</head>
+<body>
+    <main>
+        <header id="principal"> 
+            <div class="logo"></div> 
+            <h1>Lista de etiquetas</h1>                       
+        </header>
+        <nav class="menu">  
+            <ul>
+                <li><a href="Estructural.html">Estructurales</a></li>
+                <li><a href="multimedia.html">Multimedia</a></li>
+                <li><a class="activo" href="control.html">control</a></li>
+            </ul>  
+        </nav>
+        <div id="contenedor_principal"> 
+            <table>
+                <caption>Etiquetas de control</caption>
+                <thead>
+                    <tr>
+                        <th>Etiqueta</th>
+                        <th>Descripcion</th>
+                        <th>Propiedades</th>
+                        <th>Ejemplo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+            <th>Etiqueta</th>
+            <th>Propiedades</th>
+            <th>Descripción</th>
+            <th>Ejemplo</th>
+        </tr>
+
+        <tr>
+            <td><pre>&lt;form action="url" method="post"&gt;&lt;/form&gt;</pre></td>
+            <td><b>action:</b> destino de envío<br><b>method:</b> GET o POST</td>
+            <td>Contenedor de campos para enviar datos.</td>
+            <td>
+                <form>
+                    <input type="text" placeholder="Nombre">
+                </form>
+            </td>
+        </tr>
+        
+        <tr>
+            <td><pre>&lt;input type="text"&gt;</pre></td>
+            <td><b>type:</b> tipo de entrada (text, password, email, etc.)</td>
+            <td>Crea un campo de entrada de texto.</td>
+            <td><input type="text" placeholder="Ejemplo"></td>
+        </tr>
+
+        <tr>
+            <td><pre>&lt;button&gt;Texto&lt;/button&gt;</pre></td>
+            <td><b>type:</b> button, submit, reset</td>
+            <td>Crea un botón interactivo.</td>
+            <td><button>Click aquí</button></td>
+        </tr>
+
+        <tr>
+            <td><pre>&lt;select&gt;&lt;option&gt;&lt;/option&gt;&lt;/select&gt;</pre></td>
+            <td><b>name:</b> nombre del campo<br><b>value:</b> valor de opción</td>
+            <td>Despliega una lista de opciones.</td>
+            <td>
+                <select>
+                    <option>Opción 1</option>
+                    <option>Opción 2</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td><pre>&lt;textarea&gt;&lt;/textarea&gt;</pre></td>
+            <td><b>rows:</b> número de filas<br><b>cols:</b> número de columnas</td>
+            <td>Campo de texto de varias líneas.</td>
+            <td><textarea rows="2" cols="20">Ejemplo</textarea></td>
+        </tr>
+                </tbody>
+            </table>                  
+        </div>
+        <footer id="fprincipal">
+             <div>Todos los derechos reservados por el SENA</div>
+        </footer>
+    </main>
+    
+</body>
+</html>
